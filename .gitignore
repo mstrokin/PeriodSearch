@@ -147,3 +147,8 @@ diag/
 # Include the .github directory and its contents
 !/.github/
 !/.github/**
+
+# macOS standalone build artifacts (Makefile_macos)
+period_search/*.o
+period_search/boinc_compat/*.o
+period_search/period_search_BOINC
